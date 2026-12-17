@@ -42,7 +42,7 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 ## 📫 Me contacter
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/TON-PROFIL)
-- 🌐 [Portfolio](https://TON-PORTFOLIO)
+- 🌐 [Portfolio](https://github.com/WADE57/Mon-portfolio)
 - ✉️ abdouwade1996@gmail.com
 
 🌍 Français (C1) · English (B2) · Wolof (langue maternelle)
