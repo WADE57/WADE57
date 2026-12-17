@@ -1,8 +1,8 @@
 # WADE
 
-# Salut, moi c'est Abdou 👋
+# Salut, moi c'est Abdou
 
-Étudiant en **Master 2 Data Science** à l'Université d'Angers, titulaire d'un **Master en Calcul Scientifique** (Université de Strasbourg).
+Étudiant en **Master Data Science** à l'Université d'Angers, titulaire d'un **Master en Calcul Scientifique** (Université de Strasbourg).
 J'analyse, modélise et exploite des données complexes grâce aux **statistiques, au machine learning et à la quantification d'incertitude**.
 
 🎯 **Je recherche une alternance en Data Science / Machine Learning** (rythme M2, basé à Angers, ouvert à la mobilité).
@@ -46,7 +46,3 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 - ✉️ abdouwade1996@gmail.com
 
 🌍 Français (C1) · English (B2) · Wolof (langue maternelle)
-
----
-
-*Dernière mise à jour : décembre 2026*
