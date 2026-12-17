@@ -1,8 +1,6 @@
-# WADE
+# Abdou WADE
 
-# Salut, moi c'est Abdou
-
-Étudiant en **Master Data Science** à l'Université d'Angers, titulaire d'un **Master en Calcul Scientifique** (Université de Strasbourg).
+Étudiant en **Master Mathématiques et Applications, parcours Data Science**, à l’Université d’Angers, titulaire d'un **Master en Calcul Scientifique** (Université de Strasbourg).
 J'analyse, modélise et exploite des données complexes grâce aux **statistiques, au machine learning et à la quantification d'incertitude**.
 
 🎯 **Je recherche une alternance en Data Science / Machine Learning** (rythme M2, basé à Angers, ouvert à la mobilité).
@@ -17,8 +15,8 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 
 | Projet | Description | Technos |
 |--------|-------------|---------|
-| [**Enron Discovery**](https://github.com/WADE57/enron-discovery) | Traitement de 517k emails : préprocessing NLP, base relationnelle optimisée, recherche plein texte (FTS + index GIN), reconstruction de conversations, graphe d'influence | Django, PostgreSQL, Docker |
-| [**Prédiction conforme**](https://github.com/WADE57/conformal-prediction) | Split conformal, intervalles sans hypothèse de distribution, couverture empirique, comparaison avec bootstrap et méthodes bayésiennes | Python, Scikit-learn, NumPy |
+| [**Enron Discovery**](https://github.com/WADE57/enron_discovery) | Traitement de 517k emails : préprocessing NLP, base relationnelle optimisée, recherche plein texte (FTS + index GIN), reconstruction de conversations, graphe d'influence | Django, PostgreSQL, Docker |
+| [**Prédiction conforme**](https://github.com/WADE57/conformal-prediction) | Méthodes de prédiction conforme : intervalles de prédiction sans hypothèse de distribution et étude de leur couverture empirique | Python, Scikit-learn, NumPy |
 | [**Filtre de Kalman étendu**](https://github.com/WADE57/extended-kalman-filter) | Estimation séquentielle de paramètres sur données bruitées, calibration de modèles numériques, analyse de stabilité (stage M2, ICube) | Python, Matplotlib |
 | [**Planification de trajectoire**](https://github.com/WADE57/boustrophedon-path-planning) | Décomposition boustrophédon avec détection d'obstacles, visualisation sous Paraview (stage M1, Cemosis / IRMA) | Python, Feel++, Paraview |
 
