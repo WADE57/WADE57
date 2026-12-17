@@ -16,9 +16,9 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 | Projet | Description | Technos |
 |--------|-------------|---------|
 | [**Enron Discovery**](https://github.com/WADE57/enron_discovery) | Traitement de 517k emails : préprocessing NLP, base relationnelle optimisée, recherche plein texte (FTS + index GIN), reconstruction de conversations, graphe d'influence | Django, PostgreSQL, Docker |
-| [**Prédiction conforme**] | Méthodes de prédiction conforme : intervalles de prédiction sans hypothèse de distribution et étude de leur couverture empirique | Python, Scikit-learn, NumPy |
-| [**Filtre de Kalman étendu**] | Estimation séquentielle de paramètres sur données bruitées, calibration de modèles numériques, analyse de stabilité (stage M2, ICube) | Python, Matplotlib |
-| [**Planification de trajectoire**] | Décomposition boustrophédon avec détection d'obstacles, visualisation sous Paraview (stage M1, Cemosis / IRMA) | Python, Feel++, Paraview |
+| **Prédiction conforme** | Méthodes de prédiction conforme : intervalles de prédiction sans hypothèse de distribution et étude de leur couverture empirique | Python, Scikit-learn, NumPy |
+| **Filtre de Kalman étendu** | Estimation séquentielle de paramètres sur données bruitées, calibration de modèles numériques, analyse de stabilité (stage M2, ICube) | Python, Matplotlib |
+| **Planification de trajectoire** | Décomposition boustrophédon avec détection d'obstacles, visualisation sous Paraview (stage M1, Cemosis / IRMA) | Python, Feel++, Paraview |
 
 ## 🛠️ Stack
 
@@ -41,6 +41,6 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/bayendiaye/)
 - 🌐 [Portfolio](https://github.com/WADE57/Mon-portfolio)
-- ✉️ abdouwade1996@gmail.com
+- ✉️ [abdouwade1996@gmail.com](mailto:abdouwade1996@gmail.com)
 
 🌍 Français (C1) · English (B2) · Wolof (langue maternelle)
