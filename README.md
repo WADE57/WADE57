@@ -16,9 +16,9 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 | Projet | Description | Technos |
 |--------|-------------|---------|
 | [**Enron Discovery**](https://github.com/WADE57/enron_discovery) | Traitement de 517k emails : préprocessing NLP, base relationnelle optimisée, recherche plein texte (FTS + index GIN), reconstruction de conversations, graphe d'influence | Django, PostgreSQL, Docker |
-| [**Prédiction conforme**](https://github.com/WADE57/conformal-prediction) | Méthodes de prédiction conforme : intervalles de prédiction sans hypothèse de distribution et étude de leur couverture empirique | Python, Scikit-learn, NumPy |
-| [**Filtre de Kalman étendu**](https://github.com/WADE57/extended-kalman-filter) | Estimation séquentielle de paramètres sur données bruitées, calibration de modèles numériques, analyse de stabilité (stage M2, ICube) | Python, Matplotlib |
-| [**Planification de trajectoire**](https://github.com/WADE57/boustrophedon-path-planning) | Décomposition boustrophédon avec détection d'obstacles, visualisation sous Paraview (stage M1, Cemosis / IRMA) | Python, Feel++, Paraview |
+| [**Prédiction conforme**] | Méthodes de prédiction conforme : intervalles de prédiction sans hypothèse de distribution et étude de leur couverture empirique | Python, Scikit-learn, NumPy |
+| [**Filtre de Kalman étendu**] | Estimation séquentielle de paramètres sur données bruitées, calibration de modèles numériques, analyse de stabilité (stage M2, ICube) | Python, Matplotlib |
+| [**Planification de trajectoire**] | Décomposition boustrophédon avec détection d'obstacles, visualisation sous Paraview (stage M1, Cemosis / IRMA) | Python, Feel++, Paraview |
 
 ## 🛠️ Stack
 
