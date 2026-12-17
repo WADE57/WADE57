@@ -41,7 +41,7 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 
 ## 📫 Me contacter
 
-- 💼 [LinkedIn]([www.linkedin.com/in/](https://www.linkedin.com/in/bayendiaye/))
+- 💼 [LinkedIn](https://www.linkedin.com/in/bayendiaye/)
 - 🌐 [Portfolio](https://github.com/WADE57/Mon-portfolio)
 - ✉️ abdouwade1996@gmail.com
 
