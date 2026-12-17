@@ -5,12 +5,6 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 
 🎯 **Je recherche une alternance en Data Science / Machine Learning** (rythme M2, basé à Angers, ouvert à la mobilité).
 
-## 🔭 En ce moment
-
-- 📐 Prédiction conforme : intervalles de confiance *distribution-free* et couverture empirique (Université d'Angers, 2025-2026)
-- 🔎 Analyse de données textuelles à grande échelle avec **Enron Discovery** (517k emails)
-- 📚 Veille sur le ML, l'incertitude et la modélisation stochastique
-
 ## 🚀 Projets
 
 | Projet | Description | Technos |
@@ -24,7 +18,7 @@ J'analyse, modélise et exploite des données complexes grâce aux **statistique
 
 **Data Science & ML** : classification, régression, prédiction conforme, quantification d'incertitude, modélisation statistique, data mining (ACP, clustering)
 
-**Langages** : Python (Pandas, NumPy, Scikit-learn) · SQL · R · C/C++ · Julia
+**Langages** : Python (Pandas, NumPy, Scikit-learn) · SQL · R · C/C++ · Julia  · Rust
 
 **Bases de données** : PostgreSQL
 
